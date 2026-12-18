@@ -1,0 +1,7 @@
+SELECT DB_NAME() AS CurrentDatabase;
+
+SELECT TABLE_CATALOG, TABLE_SCHEMA, TABLE_NAME
+FROM PowerBiReports.INFORMATION_SCHEMA.TABLES
+WHERE TABLE_NAME LIKE '%UrbRur%';
+SELECT *
+FROM PowerBiReports.dbo.Tbl_WorldUrbRurWisePopulationData;
